@@ -1,0 +1,15 @@
+# p5.js projects
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / npm (如果将来需要 npm 依赖)
+node_modules/
+
+# OS
+.DS_Store
